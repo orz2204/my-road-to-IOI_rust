@@ -1,5 +1,4 @@
-fn main ()
-{
+fn main () {
     // Declare variables with different data types
     
     let age: i32 = 14;
